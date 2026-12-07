@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-07",
+  "sites": {
+    "toysreloved": {
+      "site": "toysreloved",
+      "fetched_at": "2026-12-07T11:29:44+00:00",
+      "status": "blocked",
+      "total_listings": null,
+      "categories": {},
+      "brands_top10": [],
+      "price_buckets_eur": {},
+      "conditions": {},
+      "sample_listings": [],
+      "error": "HTTP 403; tried 7 URL(s), last: https://toysreloved.de/sitemap.xml",
+      "raw_cache_path": null,
+      "diagnostics": {}
+    },
+    "stuffle": {
+      "site": "stuffle",
+      "fetched_at": "2026-12-07T11:33:24+00:00",
+      "status": "ok",
+      "total_listings": 500,
+      "categories": {},
+      "brands_top10": [],
+      "price_buckets_eur": {},
+      "conditions": {},
+      "sample_listings": [],
+      "error": null,
+      "raw_cache_path": "/home/runner/work/NIGHTINGALE/NIGHTINGALE/data/raw/stuffle/2026-12-07/toys.html",
+      "diagnostics": {
+        "winning_url": "https://stuffle.com/suche?kategorie=spielzeug",
+        "response_bytes": 452896,
+        "page_title": "Suche — Stuffle",
+        "text_preview": "Suche — Stuffle Zum Inhalt springen Handgeprüft Faire Preise 30 Tage Rückgabe Gratisversand ab 20 € Handgeprüft Faire Preise 30 Tage Rückgabe Gratisversand ab 20 € Kaufen Verkaufen Suche Wunschliste Warenkorb Anmelden Damen Herren Kinder Zuhause Freizeit Spielzeug Marken New In Neu Bekleidung Schuhe Taschen Accessoires Sport Schmuck Kosmetik Was suchen Sie? Marke, Artikel, Farbe oder Größe – wir finden das passende Einzelstück. Suchen Ideen Sommerkleid Blumen Nike Air Max Vintage Lederjacke Levi's 501 Jeans Espresso Tassen Hugo Boss Hemd Adidas Jogginghose Kinderschuhe Gr. 28 Puma Laufschuhe Porzellan Vase Oder stöbern Sie in einer Abteilung Damen Herren Kinder Zuhause Freizeit Spielzeug Geprüfte Artikel Kostenloser Versand ab 20 € Nachhaltig shoppen 30 Tage Rückgaberecht Bleiben Sie infor",
+        "detected_platform": "unknown"
+      }
+    },
+    "sellpy": {
+      "site": "sellpy",
+      "fetched_at": "2026-12-07T11:33:33+00:00",
+      "status": "ok",
+      "total_listings": null,
+      "categories": {},
+      "brands_top10": [],
+      "price_buckets_eur": {},
+      "conditions": {},
+      "sample_listings": [],
+      "error": null,
+      "raw_cache_path": "/home/runner/work/NIGHTINGALE/NIGHTINGALE/data/raw/sellpy/2026-12-07/toys.html",
+      "diagnostics": {
+        "winning_url": "https://www.sellpy.com/c/kids/toys",
+        "response_bytes": 7240,
+        "page_title": null,
+        "text_preview": null,
+        "detected_platform": "unknown"
+      }
+    },
+    "tildi": {
+      "site": "tildi",
+      "fetched_at": "2026-12-07T11:33:41+00:00",
+      "status": "blocked",
+      "total_listings": null,
+      "categories": {},
+      "brands_top10": [],
+      "price_buckets_eur": {},
+      "conditions": {},
+      "sample_listings": [],
+      "error": "HTTP 403; tried 6 URL(s), last: https://tildi.com/sitemap.xml",
+      "raw_cache_path": null,
+      "diagnostics": {}
+    }
+  }
+}
